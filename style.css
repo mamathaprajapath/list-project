@@ -1,0 +1,32 @@
+body {
+  font-family: Arial;
+  background: lightseagreen;
+}
+
+.todo-container {
+  width: 300px;
+  margin: 100px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 5px 10px 10px rgba(17, 16, 16, 0.318);
+}
+
+input {
+  width: 70%;
+  padding: 5px;
+}
+
+button {
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+li {
+  margin: 10px;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: rgb(219, 95, 95);
+}
